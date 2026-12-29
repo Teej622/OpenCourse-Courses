@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "name": "OpenCourse",
+  "featured": "learning-to-learn",
+  "courses": [
+    {
+      "id": "learning-to-learn",
+      "title": "Learning to Learn",
+      "description": "Can you remember three café orders? Try a memory challenge, learn how to practise between sessions and build a seven-day plan for a skill you choose.",
+      "level": "Beginner",
+      "version": "1.0.0",
+      "icon": "book",
+      "accent": "purple",
+      "buddy": "cat",
+      "questions": 8,
+      "minutes": 30,
+      "sha256": "2373f4a74424522e9d71a7828f9b8d874be7282a3a614b25b25c13a931cc13cf",
+      "changes": "First edition with a café memory challenge, guided practice and a seven-day plan.",
+      "minClient": "0.0.3-beta.1"
+    },
+    {
+      "id": "blank",
+      "title": "Blank course",
+      "description": "An editable course template. Replace the placeholders with your own lesson and questions.",
+      "level": "Beginner",
+      "version": "1.0.0",
+      "icon": "book",
+      "accent": "blue",
+      "buddy": "bird",
+      "questions": 5,
+      "minutes": 17,
+      "sha256": "c93bc1c7637bc1edef6dc042fd48f35438085f45d1a0947ae8294383c2eb3bbd",
+      "changes": "Blank template for course authors.",
+      "minClient": "0.0.1"
+    }
+  ]
+}
